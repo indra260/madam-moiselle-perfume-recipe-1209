@@ -6,9 +6,9 @@
 
 ## About
 
-Entry for [How to Make Madam Moiselle Perfume](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374) on [make.fun](https://make.fun) — a short DIY recipe in at most 280 characters, inspired by the public scent notes (citrus and orange blossom over Turkish rose, jasmine, ylang-ylang and mimosa, on patchouli, white musk, vanilla, vetiver, tonka and opoponax). It is an inspired-by home recipe, not the commercial formula. Twelve candidate formulations were dueled against the judging rubric in [DUEL.md](DUEL.md).
+Entry for [How to Make Madam Moiselle Perfume](https://make.fun/bounty/u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374) on [make.fun](https://make.fun) — a short DIY recipe in at most 280 characters, inspired by the public scent notes (orange, mandarin, bergamot and orange blossom over Turkish rose, jasmine, ylang-ylang and mimosa, on patchouli, white musk, vanilla, vetiver, tonka and opoponax). It is an inspired-by home recipe, not the commercial formula. Twelve candidate formulations, including the previous version, were dueled against the judging rubric in [DUEL.md](DUEL.md); this v2 won on labelled pyramid, fuller maceration, and flammability safety.
 
-> Inspired-by, not formula: 30ml perfumer's ethanol + drops: orange12 mandarin10 bergamot8 orange-blossom6; Turkish rose10 jasmine8 ylang4 mimosa4; patchouli8 white-musk6 vanilla5 vetiver3 tonka3 opoponax2. Macerate sealed, dark 14d, shake daily. Patch-test; avoid eyes/sun.
+> DIY inspired-by: 20ml perfumer's ethanol+drops—T: orange9 mandarin8 bergamot6 orange-blossom5; H: Turkish-rose9 jasmine7 ylang-ylang3 mimosa3; B: patchouli5 white-musk6 vanilla4 vetiver2 tonka2 opoponax1. Macerate sealed dark 21d, shake daily. Flammable; patch-test; no sun/eyes.
 
 ## Run
 

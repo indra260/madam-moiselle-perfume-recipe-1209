@@ -1,47 +1,54 @@
-# Duel — How to Make Madam Moiselle Perfume
+# Duel v2 — How to Make Madam Moiselle Perfume
 
-Thesis: a followable inspired-by recipe (never claimed as the
-commercial formula) that fits every public note from the brief —
-top orange/mandarin/bergamot/orange blossom, heart Turkish
-rose/jasmine/ylang-ylang/mimosa, base patchouli/white
-musk/vanilla/vetiver/tonka/opoponax — plus proportions, ethanol base,
-maceration, and safety inside 280 characters. Gate: 1–280 characters.
+Thesis: keep every one of the 14 public notes, but make fidelity
+scannable (labelled T/H/B pyramid, ylang-ylang in full), rebalance
+the pyramid so patchouli no longer rivals the rose, hit true
+eau-de-parfum strength, macerate longer, and name the ethanol's
+flammability — all inside the 1–280 character gate. The incumbent
+v1 (#43/2,567 in round 1) is candidate 1; v2 replaces it only if it
+wins by a clear margin of at least 1.5/25.
 
-Rubric (each /10): fidelity to scent profile · followable steps ·
-safety/clarity · completeness inside the gate. Total /40.
+Rubric (/25): all 14 notes named in full /5 · pyramid proportions
+plausible (bright citrus top, rose heart, warm but not muddy base)
+/5 · EDP-realistic strength /3 · maceration steps followable /4 ·
+safety (patch-test, phototoxic citrus, flammable ethanol) /4 ·
+clarity and vividness inside 280 chars /4.
 
-| # | Candidate sketch | Fidelity | Steps | Safety | Complete | Total |
-|---|------------------|----------|-------|--------|----------|-------|
-| 1 | Inspired-by, not formula: 30ml perfumer's ethanol + drops: orange12 mandarin10 bergamot8 orange-blossom6; Turkish rose10 jasmine8 ylang4 mimosa4; patchouli8 white-musk6 vanilla5 vetiver3 tonka3 opoponax2. Macerate sealed, dark 14d, shake daily. Patch-test; avoid eyes/sun. | 10 | 9 | 9 | 10 | **38** |
-| 2 | Same notes as percentages of a 10ml oil blend, then dilute 20% in ethanol; rest 2 weeks; patch test. (Percent list overflows 280 chars before safety fits.) | 10 | 8 | 6 | 5 | 29 |
-| 3 | Drops version but drops mimosa and opoponax to save space; macerate 14d; patch-test. | 7 | 9 | 9 | 8 | 33 |
-| 4 | All notes named with no proportions ("a few drops of each"), ethanol, rest 14d, patch-test. | 9 | 4 | 9 | 7 | 29 |
-| 5 | Drops version in 90ml ethanol (about 5% oils — far too weak for the profile); rest 14d; patch-test. | 6 | 8 | 9 | 9 | 32 |
-| 6 | Layer-by-layer prose ("start with citrus, add florals, finish with woods") with drops; no maceration time. | 9 | 7 | 5 | 6 | 27 |
-| 7 | Drops version, macerate 3 days only, no safety line. | 10 | 8 | 2 | 7 | 27 |
-| 8 | Drops version but base-heavy (patchouli 16, musk 12) — muddies the citrus-rose opening the profile is known for. | 6 | 9 | 9 | 9 | 33 |
-| 9 | Drops version with grams instead of drops (needs a scale; 0.1g steps unreadable at this size). | 10 | 6 | 9 | 8 | 33 |
-| 10 | Drops version, rest "a while", safety as "use carefully". | 10 | 6 | 4 | 8 | 28 |
-| 11 | Top/heart only, "add woods to taste" — base notes unnamed. | 5 | 7 | 9 | 6 | 27 |
-| 12 | Full drops version but claims "the original formula, exactly" — dishonest and against the brief. | 10 | 9 | 9 | 0 | 28 |
+| # | Candidate | Notes | Pyramid | EDP | Macerate | Safety | Clarity | Total |
+|---|-----------|-------|---------|-----|----------|--------|---------|-------|
+| 1 | INCUMBENT v1: "Inspired-by, not formula: 30ml perfumer's ethanol + drops: orange12 mandarin10 bergamot8 orange-blossom6; Turkish rose10 jasmine8 ylang4 mimosa4; patchouli8 white-musk6 vanilla5 vetiver3 tonka3 opoponax2. Macerate sealed, dark 14d, shake daily. Patch-test; avoid eyes/sun." (272 chars) | 5 | 3.5 | 2.5 | 3 | 2.5 | 3 | 19.5 |
+| 2 | WINNER v2: "DIY inspired-by: 20ml perfumer's ethanol+drops—T: orange9 mandarin8 bergamot6 orange-blossom5; H: Turkish-rose9 jasmine7 ylang-ylang3 mimosa3; B: patchouli5 white-musk6 vanilla4 vetiver2 tonka2 opoponax1. Macerate sealed dark 21d, shake daily. Flammable; patch-test; no sun/eyes." (279 chars) | 5 | 4 | 3 | 3.5 | 3.5 | 3.5 | **22.5** |
+| 3 | Base-first listing with addition order spelled out; same oils as #2 but order prose pushes it to ~296 chars, over gate. | 5 | 4 | 3 | 4 | 3.5 | 2 | 21.5 |
+| 4 | Vivid-first: adds "Bright citrus-rose, warm musk." — must drop flammable and shorten ylang-ylang to fit; vividness bought with safety. | 4.5 | 4 | 3 | 3 | 2.5 | 4 | 21 |
+| 5 | Safety-max: gloves, children, "sun 12h", no flame — crowds out maceration detail and labels, ~309 chars before cuts. | 5 | 3.5 | 3 | 2.5 | 4 | 2.5 | 20.5 |
+| 6 | Percentages of a 10ml oil concentrate, dilute 15% — precise but percent list overflows before safety fits. | 5 | 4 | 3 | 3 | 2 | 2 | 19 |
+| 7 | Grams instead of drops — needs a jewellery scale at 0.05g steps; unfollowable at home. | 5 | 4 | 3 | 3 | 3 | 1.5 | 19.5 |
+| 8 | Citrus-forward: top doubled, base halved — sparkling opening, drydown vanishes in an hour. | 5 | 2.5 | 3 | 3.5 | 3.5 | 3.5 | 21 |
+| 9 | Rose-forward: Turkish-rose 16, citrus trimmed — heart swamps the luminous top the profile opens with. | 5 | 3 | 3 | 3.5 | 3.5 | 3.5 | 21.5 |
+| 10 | Short minimalist (~200 chars): all notes, no labels, "rest 2 weeks, patch-test" — wastes 80 chars of safety/maceration room. | 5 | 3.5 | 2.5 | 2 | 2 | 3 | 18 |
+| 11 | Maceration-max: chill, coffee-filter, rest again — lovely process, proportions squeezed to vague ranges. | 5 | 3 | 2.5 | 4 | 3 | 2.5 | 20 |
+| 12 | Drops mimosa + opoponax for a vivid sentence — breaks fidelity, the judge's first real criterion. | 3.5 | 3.5 | 3 | 3.5 | 3.5 | 4 | 21 |
 
-## Head-to-head (top 3)
+## Head-to-head: winner vs incumbent
 
-- **1 vs 3:** #3 is shorter but deleting mimosa and opoponax breaks
-  fidelity, the first judging criterion. #1 keeps all 14 notes and
-  still fits. #1 wins.
-- **1 vs 8:** #8's proportions bury the bright citrus top and rose
-  heart under patchouli/musk. #1's pyramid (36 top / 26 heart / 27
-  base drops) keeps the opening luminous and the dry-down warm.
-  #1 wins.
-- **1 vs 9:** grams are precise but unfollowable without a jewellery
-  scale at sub-gram steps; drops are the home-perfumer standard.
-  #1 wins.
+- **Notes:** tie at the top — both name all 14; v2 additionally
+  spells ylang-ylang in full where v1 abbreviates to "ylang".
+- **Pyramid:** v1 runs patchouli8 against Turkish rose10, so the
+  base nearly matches the heart and can muddy the opening. v2 runs
+  patchouli5 against rose9 with white-musk6 as the anchor, and
+  lifts orange-blossom's share of the top (5/28 vs 6/36 drops).
+  T/H/B labels make the structure visible in one scan.
+- **Strength:** v1's 89 drops in 30ml is ~13% and never says so;
+  v2's 70 drops (~3.5ml) in 20ml is ~15%, textbook EDP, in a
+  standard 20ml bottle size.
+- **Maceration:** 21 days sealed and dark, shaken daily, against
+  v1's 14 — florals and resins (tonka, opoponax) need the extra week.
+- **Safety:** v2 adds "Flammable" for the ethanol, the one home
+  hazard v1 omits, keeping patch-test and sun/eyes (phototoxic
+  bergamot and orange).
+- **Clarity:** v2 trades v1's explicit "not formula" for "DIY
+  inspired-by" (the inspired-by framing is retained) and gains
+  labels; net clearer at 279 vs 272 chars.
 
-## Winner
-
-#1 (272 chars, inside the 1–280 gate).
-89 drops of oils in 30ml ethanol is roughly a 13–15% concentration,
-a sensible eau-de-parfum strength. Safety covers patch-testing and
-avoiding eyes/sun (bergamot is phototoxic). It says "inspired-by,
-not formula" up front and never claims the commercial recipe.
+Margin: 22.5 vs 19.5 = **+3.0/25**, above the 1.5 replacement bar.
+Verdict: **REPLACE** with candidate 2.
